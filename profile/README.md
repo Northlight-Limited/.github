@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://github.com/Northlight-Limited/northlight-radio-labs">
+    <img src="https://raw.githubusercontent.com/Northlight-Limited/northlight-radio-labs/main/Northlight%20Radio%20Labs%20Mountain%20Logo-2.png" alt="Northlight Radio Labs" width="45%">
+  </a>
+  <a href="https://github.com/Northlight-Limited/northlight-human-systems">
+    <img src="https://raw.githubusercontent.com/Northlight-Limited/northlight-human-systems/main/Northlight%20Human%20Systems%20Logo-3.png" alt="Northlight Human Systems" width="45%">
+  </a>
+</p>
 # Northlight Limited
 
 ### Engineering for human autonomy.
