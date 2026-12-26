@@ -34,6 +34,38 @@ Our interdisciplinary research investigates the preservation of intentional huma
 
 Our approach emphasizes reproducible experimentation, documented limitations and incremental validation.
 
+
+## Research Portfolio
+
+| Program | Research focus | Status |
+|---|---|---|
+| NATP v0.1.0 | Digital AAC transport | Software validated |
+| NAB v0.2.0 | DTMF and AFSK analog transport | Software validated |
+| NSRB v0.3.0 | Synthetic I/Q and SDR architecture | Software validated |
+| Northlight GNU Radio | Signal processing and waveform analysis | Active research |
+| Northlight Packet Radio | AX.25, KISS and packet interoperability | Exploratory |
+
+### Research Publications
+
+- Northlight AAC Transport Protocol — NATP v0.1
+- Northlight Analog Bridge — NAB v0.2
+- Northlight SDR Research Bridge — NSRB v0.3
+- Northlight GNU Radio research
+- Northlight Packet Radio research
+
+### Research Repositories
+
+- [Northlight Radio Labs](https://github.com/Northlight-Limited/northlight-radio-labs)
+- [Northlight Human Systems](https://github.com/Northlight-Limited/northlight-human-systems)
+- [OBF-to-RF Research](https://github.com/Northlight-Limited/obf-to-rf) (access may be restricted)
+
+### Research Integrity
+
+Northlight prioritizes exact communication recovery,
+reproducible experimentation, accessibility and human autonomy.
+Experimental software validation does not establish physical RF
+interoperability or clinical reliability.
+
 ## Research Principles
 
 - Human autonomy
